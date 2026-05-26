@@ -1,0 +1,366 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-05-25 12:00">
+  <shop>
+    <name>Sunlight</name>
+    <company>ООО «ОНИКС ТРЕЙДИНГ»</company>
+    <url>https://sunlight.net</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="1">Одежда, обувь и аксессуары</category>
+      <category id="2">Аксессуары</category>
+      <category id="3">Украшения</category>
+    </categories>
+    <offers>
+      <!-- 1. Кольцо 353172 -->
+      <offer id="353172" type="vendor.model" available="true">
+        <name>Золотое кольцо с бриллиантами природными</name>
+        <url>https://sunlight.net/catalog/ring_353172.html</url>
+        <price>202233</price>
+        <oldprice>319990</oldprice>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://g1.sunlight.net/r/w770/q85/media/products/5a2b038b-0bec-11f1-b726-005056bccafe.jpg</picture>
+        <video>https://g9.sunlight.net/media/product/video-%25s/crf23-1000/2026/02/24/2379a1fd93229b9ba217d74b50ec793c28f97cc1.mp4</video>
+        <store>true</store>
+        <pickup>true</pickup>
+        <delivery>true</delivery>
+        <typePrefix>Кольцо</typePrefix>
+        <vendor>Академия Бриллиантов</vendor>
+        <model>из золота с бриллиантами</model>
+        <description>Кольцо с 1 бриллиантом природным, 0.5 карат, огранка круг 57 граней, цвет 5, чистота 7, тип огранки А; Розовое и белое золото 585 пробы.</description>
+        <sales_notes>Бесплатная доставка</sales_notes>
+        <param name="Каратность точная">0.5</param>
+        <param name="Каратность">0.5</param>
+        <param name="Материал">Золото</param>
+        <param name="Проба золота">585</param>
+        <param name="Тип золота">Розовое и белое</param>
+        <param name="Вставка">Бриллиант природный</param>
+        <param name="Огранка">круг</param>
+        <param name="Тип огранки">А</param>
+        <param name="Количество граней">57</param>
+        <param name="Количество бриллиантов">1</param>
+        <param name="Чистота">7</param>
+        <param name="Цвет">5</param>
+      </offer>
+
+      <!-- 2. Кольцо 408422 -->
+      <offer id="408422" type="vendor.model" available="true">
+        <name>Золотое кольцо с бриллиантами природными</name>
+        <url>https://sunlight.net/catalog/ring_408422.html</url>
+        <price>182592</price>
+        <oldprice>274990</oldprice>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://g9.sunlight.net/r/w770/q85/media/products/636e1a1c6854838c0d0001b32152bd668d57a54a.jpg</picture>
+        <video>https://g6.sunlight.net/media/product/video-%25s/crf23-1000/2025/11/20/a5aa18acb09900b82cbe6098dbe0d9ee9ad5af9f.mp4</video>
+        <store>true</store>
+        <pickup>true</pickup>
+        <delivery>true</delivery>
+        <typePrefix>Кольцо</typePrefix>
+        <vendor>Академия Бриллиантов</vendor>
+        <model>из золота с бриллиантами</model>
+        <description>Кольцо с 1 бриллиантом природным, 0.5 карат, огранка круг 57 граней, цвет 6, чистота 9, тип огранки А; Розовое золото 585 пробы.</description>
+        <sales_notes>Бесплатная доставка</sales_notes>
+        <param name="Каратность точная">0.5</param>
+        <param name="Каратность">0.5</param>
+        <param name="Материал">Золото</param>
+        <param name="Проба золота">585</param>
+        <param name="Тип золота">Розовое</param>
+        <param name="Вставка">Бриллиант природный</param>
+        <param name="Огранка">круг</param>
+        <param name="Тип огранки">А</param>
+        <param name="Количество граней">57</param>
+        <param name="Количество бриллиантов">1</param>
+        <param name="Чистота">9</param>
+        <param name="Цвет">6</param>
+      </offer>
+
+      <!-- 3. Кольцо 989872 -->
+      <offer id="989872" type="vendor.model" available="true">
+        <name>Золотое кольцо с бриллиантами природными</name>
+        <url>https://sunlight.net/catalog/ring_989872.html</url>
+        <price>199673</price>
+        <oldprice>319990</oldprice>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://g8.sunlight.net/r/w770/q85/media/products/a3f86ffa-1cbb-11ef-b4ac-005056bccafe.jpg</picture>
+        <video>https://g8.sunlight.net/media/product/video-%25s/crf23-1000/2026/01/22/9aa7991c3e0b07f49330efd74a954091ecf7d5a6.mp4</video>
+        <store>true</store>
+        <pickup>true</pickup>
+        <delivery>true</delivery>
+        <typePrefix>Кольцо</typePrefix>
+        <vendor>Академия Бриллиантов</vendor>
+        <model>из золота с бриллиантами</model>
+        <description>Кольцо с 1 бриллиантом природным, 0.5 карат, огранка принцесса 65 граней, цвет 3, чистота 4, тип огранки А; 18 бриллиантами природными, 0.134 карат, огранка круг 57 граней, цвет 3, чистота 6, тип огранки А; Розовое золото 585 пробы.</description>
+        <sales_notes>Бесплатная доставка</sales_notes>
+        <param name="Каратность точная">0.5</param>
+        <param name="Каратность">0.5</param>
+        <param name="Материал">Золото</param>
+        <param name="Проба золота">585</param>
+        <param name="Тип золота">Розовое</param>
+        <param name="Вставка">Бриллиант природный</param>
+        <param name="Огранка">принцесса</param>
+        <param name="Тип огранки">А</param>
+        <param name="Количество граней">65</param>
+        <param name="Количество бриллиантов">1</param>
+        <param name="Чистота">4</param>
+        <param name="Цвет">3</param>
+      </offer>
+
+      <!-- 4. Кольцо 368887 -->
+      <offer id="368887" type="vendor.model" available="true">
+        <name>Золотое кольцо с бриллиантами природными</name>
+        <url>https://sunlight.net/catalog/ring_368887.html</url>
+        <price>606991</price>
+        <oldprice>819990</oldprice>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://g6.sunlight.net/r/w770/q85/media/products/03339636-0085-11ef-b488-005056bccafe.jpg</picture>
+        <video>https://g2.sunlight.net/media/product/video-crf23-1000/2024/05/03/3769f9409de3ce587c6efdc544ab3cee97a47a6e.mp4</video>
+        <store>true</store>
+        <pickup>true</pickup>
+        <delivery>false</delivery>
+        <typePrefix>Кольцо</typePrefix>
+        <vendor>Академия Бриллиантов</vendor>
+        <model>из золота с бриллиантами</model>
+        <description>Кольцо с 1 бриллиантом природным, 1. карат, огранка принцесса 65 граней, цвет 2, чистота 6; 16 бриллиантами природными, 0.202 карат, огранка круг 57 граней, цвет 3, чистота 6; Белое золото 585 пробы.</description>
+        <sales_notes>Бесплатная доставка</sales_notes>
+        <param name="Каратность точная">1.0</param>
+        <param name="Каратность">1</param>
+        <param name="Материал">Золото</param>
+        <param name="Проба золота">585</param>
+        <param name="Тип золота">Белое</param>
+        <param name="Вставка">Бриллиант природный</param>
+        <param name="Огранка">принцесса</param>
+        <param name="Количество граней">65</param>
+        <param name="Количество бриллиантов">1</param>
+        <param name="Чистота">6</param>
+        <param name="Цвет">2</param>
+      </offer>
+
+      <!-- 5. Кольцо 368443 -->
+      <offer id="368443" type="vendor.model" available="true">
+        <name>Золотое кольцо с бриллиантами природными</name>
+        <url>https://sunlight.net/catalog/ring_368443.html</url>
+        <price>1110591</price>
+        <oldprice>1379990</oldprice>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://g0.sunlight.net/r/w770/q85/media/products/a9a2f7c9-fe46-11ee-b485-005056bccafe.jpg</picture>
+        <video>https://g0.sunlight.net/media/product/video-crf23-1000/2024/11/29/730a2c2ce57cecb0f12d8b09a117d19d36af2294.mp4</video>
+        <store>true</store>
+        <pickup>true</pickup>
+        <delivery>false</delivery>
+        <typePrefix>Кольцо</typePrefix>
+        <vendor>Академия Бриллиантов</vendor>
+        <model>из золота с бриллиантами</model>
+        <description>Кольцо с 1 бриллиантом природным, 1. карат, огранка круг 57 граней, цвет 1, чистота 4; 16 бриллиантами природными, 0.165 карат, огранка круг 57 граней, цвет 3, чистота 6; Белое золото 585 пробы.</description>
+        <sales_notes>Бесплатная доставка</sales_notes>
+        <param name="Каратность точная">1.0</param>
+        <param name="Каратность">1</param>
+        <param name="Материал">Золото</param>
+        <param name="Проба золота">585</param>
+        <param name="Тип золота">Белое</param>
+        <param name="Вставка">Бриллиант природный</param>
+        <param name="Огранка">круг</param>
+        <param name="Количество граней">57</param>
+        <param name="Количество бриллиантов">1</param>
+        <param name="Чистота">4</param>
+        <param name="Цвет">1</param>
+      </offer>
+
+      <!-- 6. Кольцо 368892 -->
+      <offer id="368892" type="vendor.model" available="true">
+        <name>Золотое кольцо с бриллиантами природными</name>
+        <url>https://sunlight.net/catalog/ring_368892.html</url>
+        <price>666491</price>
+        <oldprice>889990</oldprice>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://g0.sunlight.net/r/w770/q85/media/products/5c87f7b5-0081-11ef-b488-005056bccafe.jpg</picture>
+        <video>https://g7.sunlight.net/media/product/video-%25s/crf23-1000/2026/02/24/11a9a8ae29ad0d46e971dd953ff35e3e50857a2b.mp4</video>
+        <store>true</store>
+        <pickup>true</pickup>
+        <delivery>false</delivery>
+        <typePrefix>Кольцо</typePrefix>
+        <vendor>Академия Бриллиантов</vendor>
+        <model>из золота с бриллиантами</model>
+        <description>Кольцо с 1 бриллиантом природным, 1. карат, огранка круг 57 граней, цвет 4, чистота 6, тип огранки А; 16 бриллиантами природными, 0.153 карат, огранка круг 57 граней, цвет 3, чистота 6, тип огранки А; Белое золото 585 пробы.</description>
+        <sales_notes>Бесплатная доставка</sales_notes>
+        <param name="Каратность точная">1.0</param>
+        <param name="Каратность">1</param>
+        <param name="Материал">Золото</param>
+        <param name="Проба золота">585</param>
+        <param name="Тип золота">Белое</param>
+        <param name="Вставка">Бриллиант природный</param>
+        <param name="Огранка">круг</param>
+        <param name="Тип огранки">А</param>
+        <param name="Количество граней">57</param>
+        <param name="Количество бриллиантов">1</param>
+        <param name="Чистота">6</param>
+        <param name="Цвет">4</param>
+      </offer>
+
+      <!-- 7. Кольцо 253821 -->
+      <offer id="253821" type="vendor.model" available="true">
+        <name>Золотое кольцо с бриллиантами природными</name>
+        <url>https://sunlight.net/catalog/ring_253821.html</url>
+        <price>244792</price>
+        <oldprice>339990</oldprice>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://g8.sunlight.net/r/w770/q85/media/products/f7967efca1a87954eb62b5f73e00c910b608e068.jpg</picture>
+        <video>https://g7.sunlight.net/media/product/video-%25s/crf23-1000/2026/01/28/fe6d660d66886e0bdf8cd0c79e61bed14b456a87.mp4</video>
+        <store>true</store>
+        <pickup>true</pickup>
+        <delivery>true</delivery>
+        <typePrefix>Кольцо</typePrefix>
+        <vendor>Академия Бриллиантов</vendor>
+        <model>из золота с бриллиантами</model>
+        <description>Кольцо с 19 бриллиантами природными, 2.079 карат, огранка круг 57 граней, цвет 3, чистота 6; Розовое золото 585 пробы.</description>
+        <sales_notes>Бесплатная доставка</sales_notes>
+        <param name="Каратность точная">2.079</param>
+        <param name="Каратность">2</param>
+        <param name="Материал">Золото</param>
+        <param name="Проба золота">585</param>
+        <param name="Тип золота">Розовое</param>
+        <param name="Вставка">Бриллиант природный</param>
+        <param name="Огранка">круг</param>
+        <param name="Количество граней">57</param>
+        <param name="Количество бриллиантов">19</param>
+        <param name="Чистота">6</param>
+        <param name="Цвет">3</param>
+      </offer>
+
+      <!-- 8. Кольцо 253820 -->
+      <offer id="253820" type="vendor.model" available="true">
+        <name>Золотое кольцо с бриллиантами природными</name>
+        <url>https://sunlight.net/catalog/ring_253820.html</url>
+        <price>280793</price>
+        <oldprice>449990</oldprice>
+        <currencyId>RUR</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://g7.sunlight.net/r/w770/q85/media/products/a48415dca9880f55d25737438e14cd3b899d2f17.jpg</picture>
+        <video>https://g5.sunlight.net/media/product/video-%25s/crf23-1000/2026/01/15/8baa55d7373ac62e54a641d15179a8abcf9d3556.mp4</video>
+        <store>true</store>
+        <pickup>true</pickup>
+        <delivery>false</delivery>
+        <typePrefix>Кольцо</typePrefix>
+        <vendor>Академия Бриллиантов</vendor>
+        <model>из золота с бриллиантами</model>
+        <description>Кольцо с 20 бриллиантами природными, 2.188 карат, огранка круг 57 граней, цвет 3, чистота 6, тип огранки А; Желтое золото 585 пробы.</description>
+        <sales_notes>Бесплатная доставка</sales_notes>
+        <param name="Каратность точная">2.188</param>
+        <param name="Каратность">2</param>
+        <param name="Материал">Золото</param>
+        <param name="Проба золота">585</param>
+        <param name="Тип золота">Желтое</param>
+        <param name="Вставка">Бриллиант природный</param>
+        <param name="Огранка">круг</param>
+        <param name="Тип огранки">А</param>
+        <param name="Количество граней">57</param>
+        <param name="Количество бриллиантов">20</param>
+        <param name="Чистота">6</param>
+        <param name="Цвет">3</param>
+      </offer>
+
+      <!-- 9. Кольцо 253817 -->
+      <offer id="253817" type="vendor.model" available="true">
+        <name>Золотое кольцо с бриллиантами природными</name>
+        <url>https://sunlight.net/catalog/ring_253817.html</url>
+        <price>246392</price>
+        <oldprice>349990</oldprice>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://g3.sunlight.net/r/w770/q85/media/products/3542505f199044980e14d8f739224765340b82c1.jpg</picture>
+        <video>https://g3.sunlight.net/media/product/video-%25s/crf23-1000/2026/01/15/753642f0ab25aa5d2d41d062c4b24d0d31fdf12e.mp4</video>
+        <store>true</store>
+        <pickup>true</pickup>
+        <delivery>true</delivery>
+        <typePrefix>Кольцо</typePrefix>
+        <vendor>Академия Бриллиантов</vendor>
+        <model>из золота с бриллиантами</model>
+        <description>Кольцо с 20 бриллиантами природными, 2.2 карат, огранка круг 57 граней, цвет 3, чистота 6, тип огранки А; Желтое золото 585 пробы.</description>
+        <sales_notes>Бесплатная доставка</sales_notes>
+        <param name="Каратность точная">2.2</param>
+        <param name="Каратность">2</param>
+        <param name="Материал">Золото</param>
+        <param name="Проба золота">585</param>
+        <param name="Тип золота">Желтое</param>
+        <param name="Вставка">Бриллиант природный</param>
+        <param name="Огранка">круг</param>
+        <param name="Тип огранки">А</param>
+        <param name="Количество граней">57</param>
+        <param name="Количество бриллиантов">20</param>
+        <param name="Чистота">6</param>
+        <param name="Цвет">3</param>
+      </offer>
+
+      <!-- 10. Кольцо 345303 -->
+      <offer id="345303" type="vendor.model" available="true">
+        <name>Золотое кольцо с бриллиантами природными</name>
+        <url>https://sunlight.net/catalog/ring_345303.html</url>
+        <price>455591</price>
+        <oldprice>619990</oldprice>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://g4.sunlight.net/r/w770/q85/media/products/081145478567b0ef6630da08af81c334ccec6e67.jpg</picture>
+        <video>https://g9.sunlight.net/media/product/video-%25s/crf23-1000/2026/01/28/785d5d0dfe3a63ab533b4f8c9d67a335bad9b6e7.mp4</video>
+        <store>true</store>
+        <pickup>true</pickup>
+        <delivery>false</delivery>
+        <typePrefix>Кольцо</typePrefix>
+        <vendor>Академия Бриллиантов</vendor>
+        <model>из золота с бриллиантами</model>
+        <description>Кольцо с 16 бриллиантами природными, 3.042 карат, огранка круг 57 граней, цвет 4, чистота 6, тип огранки А; Желтое золото 585 пробы.</description>
+        <sales_notes>Бесплатная доставка</sales_notes>
+        <param name="Каратность точная">3.042</param>
+        <param name="Каратность">3</param>
+        <param name="Материал">Золото</param>
+        <param name="Проба золота">585</param>
+        <param name="Тип золота">Желтое</param>
+        <param name="Вставка">Бриллиант природный</param>
+        <param name="Огранка">круг</param>
+        <param name="Тип огранки">А</param>
+        <param name="Количество граней">57</param>
+        <param name="Количество бриллиантов">16</param>
+        <param name="Чистота">6</param>
+        <param name="Цвет">4</param>
+      </offer>
+
+      <!-- 11. Кольцо 253824 -->
+      <offer id="253824" type="vendor.model" available="true">
+        <name>Золотое кольцо с бриллиантами природными</name>
+        <url>https://sunlight.net/catalog/ring_253824.html</url>
+        <price>683491</price>
+        <oldprice>909990</oldprice>
+        <currencyId>RUR</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://g6.sunlight.net/r/w770/q85/media/products/a6cc85d1460a3b9039d5ebb5549fa84c612cb67b.jpg</picture>
+        <video>https://g2.sunlight.net/media/product/video-%25s/crf23-1000/2026/05/18/3554b7824b2ebcc529e4f2dea2ce68fbb8f4cd2e.mp4</video>
+        <store>true</store>
+        <pickup>true</pickup>
+        <delivery>false</delivery>
+        <typePrefix>Кольцо</typePrefix>
+        <vendor>Академия Бриллиантов</vendor>
+        <model>из золота с бриллиантами</model>
+        <description>Кольцо с 16 бриллиантами природными, 3.98 карат, огранка круг 57 граней, цвет 3, чистота 6, тип огранки А; Розовое золото 585 пробы.</description>
+        <sales_notes>Бесплатная доставка</sales_notes>
+        <param name="Каратность точная">3.98</param>
+        <param name="Каратность">3</param>
+        <param name="Материал">Золото</param>
+        <param name="Проба золота">585</param>
+        <param name="Тип золота">Розовое</param>
+        <param name="Вставка">Бриллиант природный</param>
+        <param name="Огранка">круг</param>
+        <param name="Тип огранки">А</param>
+        <param name="Количество граней">57</param>
+        <param name="Количество бриллиантов">16</param>
+        <param name="Чистота">6</param>
+        <param name="Цвет">3</param>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
